@@ -1,8 +1,8 @@
 {:deps
  {commons-codec/commons-codec {:mvn/version "1.17.1"}
   cheshire/cheshire {:mvn/version "5.13.0"}
-  org.bouncycastle/bcprov-jdk18on {:mvn/version "1.78.1"}
-  org.bouncycastle/bcpkix-jdk18on {:mvn/version "1.78.1"}}
+  org.bouncycastle/bcprov-lts8on {:mvn/version "2.73.10"}
+  org.bouncycastle/bcpkix-lts8on {:mvn/version "2.73.10"}}
  :paths ["src" "resources" "target/classes"]
  :aliases
  {:dev

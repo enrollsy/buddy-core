@@ -26,7 +26,7 @@
    org.bouncycastle.crypto.digests.SHA3Digest
    org.bouncycastle.crypto.digests.Blake2bDigest
    org.bouncycastle.crypto.generators.Poly1305KeyGenerator
-   org.bouncycastle.crypto.engines.AESFastEngine
+   org.bouncycastle.crypto.engines.AESEngine
    org.bouncycastle.crypto.engines.SerpentEngine
    org.bouncycastle.crypto.engines.TwofishEngine
    org.bouncycastle.crypto.params.KeyParameter
@@ -56,7 +56,7 @@
 
 (def ^:no-doc ^:static
   +cipher-engines+
-  {:aes     #(AESFastEngine.)
+  {:aes     #(AESEngine.)
    :serpent #(SerpentEngine.)
    :twofish #(TwofishEngine.)})
 

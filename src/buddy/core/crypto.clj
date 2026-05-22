@@ -23,7 +23,7 @@
    org.bouncycastle.crypto.engines.TwofishEngine
    org.bouncycastle.crypto.engines.SerpentEngine
    org.bouncycastle.crypto.engines.BlowfishEngine
-   org.bouncycastle.crypto.engines.AESFastEngine
+   org.bouncycastle.crypto.engines.AESEngine
    org.bouncycastle.crypto.engines.ChaChaEngine
    org.bouncycastle.crypto.modes.CBCBlockCipher
    org.bouncycastle.crypto.modes.SICBlockCipher
@@ -44,7 +44,7 @@
 
 (def ^:no-doc
   +block-cipher-engines+
-  {:aes     #(AESFastEngine.)
+  {:aes     #(AESEngine.)
    :serpent #(SerpentEngine.)
    :twofish #(TwofishEngine.)})
 
